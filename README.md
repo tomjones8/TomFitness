@@ -4,11 +4,11 @@ A simple fitness metrics dashboard with a backend API and React frontend.
 
 ## Local development
 
-1. Install root and client dependencies:
+1. Install all dependencies and build the client:
    ```bash
    npm install
-   npm install --prefix client
    ```
+   The root install will also install client dependencies and build the frontend.
 2. Start both backend and frontend:
    ```bash
    npm run dev
